@@ -1,0 +1,30 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos temporários/backup
+*.tmp
+*.log
+*.swp
+*.swo
+~$*
+
+# Arquivos de IDE/Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos de teste
+.pytest_cache/
+
+# Saídas geradas pelo projeto
+out/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
